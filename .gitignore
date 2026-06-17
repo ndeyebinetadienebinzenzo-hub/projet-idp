@@ -1,0 +1,2 @@
+echo "temp/
+notes.txt" > .gitignore
